@@ -1,1 +1,1 @@
-Animation pour la sauvegarde de la planète !
+Une animation pour la sauvegarde de la planète !
