@@ -6,4 +6,6 @@
 > > ### Jeu climat TicTac
 
 ***
+## Lieu de l'exposition
+## Une animation sur le développement durable
 
